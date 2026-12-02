@@ -1,4 +1,7 @@
 FROM node:lts
+# Change this value to rebuild against the newest Node LTS image.
+ENV NODE_LTS_REFRESH=2026-12-02
+
 RUN npm install -g pnpm
 WORKDIR /app
 
