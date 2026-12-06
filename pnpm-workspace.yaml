@@ -15,7 +15,7 @@ overrides:
   "kysely@<0.28.17": ^0.28.17
   "lodash-es@<4.18.1": ^4.18.1
   "vite@>=8.0.0 <8.1.6": ^8.1.6
-  cross-spawn: 7.1.0
+  cross-spawn: ^7.1.1
   "ws@>=8.0.0 <8.23.0": ^8.23.0
 onlyBuiltDependencies:
   - "@prisma/engines"
